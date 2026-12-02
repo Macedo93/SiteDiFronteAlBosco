@@ -20,7 +20,7 @@ A Di Fronte al Bosco é uma casa com suítes privativas em Santa Teresa, no Esp�
 - [Família](https://di-fronte-al-bosco.vercel.app/familia/): crianças bem-vindas, suítes para até 4 hóspedes, piscina, churrasco e cozinha equipada.
 - [Fim de Semana](https://di-fronte-al-bosco.vercel.app/fim-de-semana/): roteiro de sexta a domingo — lareira, centro histórico, Rua do Lazer e piscina.
 - [Lareira](https://di-fronte-al-bosco.vercel.app/lareira/): lareira na sala de convivência para as noites frescas da serra.
-- [Onde Ficar em Santa Teresa](https://di-fronte-al-bosco.vercel.app/onde-ficar/): casa com 3 suítes a 900 m do centro histórico e da Rua do Lazer.
+- [Onde Ficar em Santa Teresa](https://di-fronte-al-bosco.vercel.app/onde-ficar/): casa com 3 suítes a 1,1 km da Rua do Lazer (uns 15 min a pé) e a 900 m do centro histórico.
 
 ## Contato
 
