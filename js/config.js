@@ -33,9 +33,9 @@ const CONFIG = {
    Usada na calculadora de estimativa do formulário de reserva.
    Ao mudar aqui, atualize também os cards no index.html e o priceRange do JSON-LD. */
 const PRECOS = {
-  'Suíte Hidromassagem': 550,
-  'Suíte 2': 450,
-  'Suíte 3': 450,
+  'Suíte Hidromassagem': 650,
+  'Suíte 2': 550,
+  'Suíte 3': 550,
 };
 
 /* Número da suíte na agenda (1 = Hidro, 2 e 3 = Suítes 2 e 3).

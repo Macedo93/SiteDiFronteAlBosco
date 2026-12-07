@@ -11,7 +11,7 @@ Volumes e posições são "n/d" — Search Console não está conectado (ver rel
 
 ## A fazer
 
-4. Página "casa inteira / até 10 hóspedes". Query: "pousada Santa Teresa casa inteira 10 pessoas". Página nova (a criar no padrão das páginas de intenção). Mudança: criar a página com o fato já existente na FAQ da home (3 suítes, 4+3+3), preço a partir de R$ 450, regras e CTA de pré-reserva; 3 links internos na home e nas páginas de suítes.
+4. Página "casa inteira / até 10 hóspedes". Query: "pousada Santa Teresa casa inteira 10 pessoas". Página nova (a criar no padrão das páginas de intenção). Mudança: criar a página com o fato já existente na FAQ da home (3 suítes, 4+3+3), preço a partir de R$ 550, regras e CTA de pré-reserva; 3 links internos na home e nas páginas de suítes.
 5. Página "como chegar sem carro / de Vitória". Query: "como chegar em Santa Teresa sem carro". Página nova. Mudança: criar a página com o que o site já diz (70 km do aeroporto de Vitória, 900 m do centro, tudo a pé no centro) + o que falta apurar com o dono (ônibus Vitória→Santa Teresa, transfer, táxi local). Sem inventar horários ou preços de transporte.
 6. Página "aniversário e comemorações". Query: "pousada Santa Teresa aniversário comemoração". Página nova. Mudança: criar a página a partir do que a casa já oferece (suíte hidromassagem, lareira, churrasco, bolo/mesa — só o que o dono confirmar).
 7. Artigo "o que fazer em Santa Teresa". Query: "o que fazer em Santa Teresa". Página nova (artigo). Mudança: expandir a seção #destino da home (Museu Mello Leitão, Rua do Lazer, vinícolas, trilhas) em artigo próprio, com links para as páginas de intenção.
@@ -23,4 +23,4 @@ Volumes e posições são "n/d" — Search Console não está conectado (ver rel
 13. Comparativas (Monthly): "Di Fronte al Bosco vs Valle di Trento" e "vs Vita Verde". Query: "Valle di Trento vs / alternativas". Mudança: só com fontes e data ("as of"), admitindo onde o concorrente é melhor. Sem inventar dados do concorrente.
 14. Ferramenta gratuita (Monthly): calculadora de diária/estimativa de estadia. Query: a definir com o dono. Mudança: aproveitar a calculadora que já existe no formulário, como página própria, sem cadastro. Depende de decisão do dono.
 15. Consolidar o bloco JSON-LD `LodgingBusiness` repetido em 8 páginas com `@id` único. Query: n/a. Páginas: home + 7 de intenção. Mudança: técnica, baixo impacto direto; só após os itens acima.
-16. NÃO FAZER: páginas para "pet friendly", "chalé" e "pousada barata" — o produto não atende (pets proibidos, não é chalé, diária a partir de R$ 450). Ver `seo/keyword-map.csv`.
+16. NÃO FAZER: páginas para "pet friendly", "chalé" e "pousada barata" — o produto não atende (pets proibidos, não é chalé, diária a partir de R$ 550). Ver `seo/keyword-map.csv`.

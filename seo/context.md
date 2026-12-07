@@ -11,9 +11,9 @@ Fonte de cada fato: arquivo do repo `Macedo93/SiteDiFronteAlBosco` (branch `seo-
 
 ## As suítes e os preços
 
-- Suíte Hidromassagem: 2 camas de casal, até 4 hóspedes, banheira de hidromassagem no banheiro privativo, closet. Diária a partir de R$ 550. Fonte: `index.html` e `suites/suite-hidromassagem/index.html`.
-- Suíte 2: 1 cama de casal + 1 de solteiro, até 3 hóspedes, banheiro privativo com box, cama extra grátis mediante pedido. A partir de R$ 450. Fonte: `index.html` e `suites/suite-2/index.html`.
-- Suíte 3: 1 cama de casal + 1 de solteiro, até 3 hóspedes, banheiro privativo, armário amplo, escrivaninha. A partir de R$ 450. Fonte: `index.html` e `suites/suite-3/index.html`.
+- Suíte Hidromassagem: 2 camas de casal, até 4 hóspedes, banheira de hidromassagem no banheiro privativo, closet. Diária a partir de R$ 650. Fonte: `index.html` e `suites/suite-hidromassagem/index.html`.
+- Suíte 2: 1 cama de casal + 1 de solteiro, até 3 hóspedes, banheiro privativo com box, cama extra grátis mediante pedido. A partir de R$ 550. Fonte: `index.html` e `suites/suite-2/index.html`.
+- Suíte 3: 1 cama de casal + 1 de solteiro, até 3 hóspedes, banheiro privativo, armário amplo, escrivaninha. A partir de R$ 550. Fonte: `index.html` e `suites/suite-3/index.html`.
 - Casa inteira: até 10 hóspedes (4+3+3). Fonte: `index.html` (JSON-LD FAQ "Quantas pessoas cabem em cada suíte?").
 - Preços são "diária de balcão / a partir de" e o valor final é confirmado no WhatsApp. Fonte: `index.html` (seção da calculadora de estimativa).
 
